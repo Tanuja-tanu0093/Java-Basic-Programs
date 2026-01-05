@@ -1,0 +1,17 @@
+package com.level3_arrayPrograms;
+
+import java.util.Scanner;
+
+public class FindTheMissingElementFromTheArray {
+	
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+	}
+	
+	
+	public static int sumOfElementsInAnArray(int arr[])
+	{
+		
+	}
+
+}

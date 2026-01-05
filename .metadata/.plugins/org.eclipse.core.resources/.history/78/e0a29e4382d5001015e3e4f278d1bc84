@@ -1,0 +1,23 @@
+/* 1)
+ * WAPT Print all elements in an array???
+
+ */
+
+package com.corelevelarrayprograms;
+
+import java.util.Scanner;
+
+public class PrintAllTheElementsInTheArray {
+
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter the size of the string ");
+		int size=sc.nextInt();
+		int originalArray[]=new int [size];
+		System.out.println("Enter the elements into an array");
+		for(int i=0;i<=originalArray.length-1;i++)
+		{
+			
+		}
+	}
+}

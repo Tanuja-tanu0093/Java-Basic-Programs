@@ -1,0 +1,4 @@
+Enter a string
+Krishnakr
+Original String :-Krishnakr
+r

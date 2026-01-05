@@ -1,0 +1,15 @@
+/*5)  WAPT Reverse a given String */
+
+package com.corelevelstringprograms;
+
+import java.util.Scanner;
+
+public class ReverseOfAString {
+	
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter a string");
+		String s=sc.next();
+	}
+
+}

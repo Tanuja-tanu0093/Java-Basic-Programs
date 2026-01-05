@@ -1,0 +1,21 @@
+/*7)
+WAPT extract all the words present in the given String ???
+ */
+package com.corelevelstringprograms;
+
+import java.util.Scanner;
+
+public class ExtractAllTheWordsPresentInTheString {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter a string");
+		String s = sc.nextLine();
+	}
+
+	public static void extractTheWordsPresentInTheString(String s) {
+
+		String []splitArray=s.split(' ');
+		}
+	}
+}

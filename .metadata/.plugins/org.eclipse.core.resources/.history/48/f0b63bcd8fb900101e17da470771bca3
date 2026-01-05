@@ -1,0 +1,16 @@
+package com.level3_arrayPrograms;
+
+public class QuickSort {
+	
+	
+	public static void quickSort(int arr[],int begin,int end)
+	{
+		if(begin<end)
+		{
+		      int partition=findPartition(arr,begin,end);
+		      quickSort(arr,begin,partition-1);
+		      quickSort(arr,partition+1,end);
+		}
+	}
+
+}
